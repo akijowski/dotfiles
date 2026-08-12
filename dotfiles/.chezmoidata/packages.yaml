@@ -28,6 +28,7 @@ packages:
       - 'wezterm'
       - 'ghostty'
       - 'epilogue-playback'
+      - 'font-fira-code-nerd-font'
       - 'font-space-mono-nerd-font'
       - 'rectangle'
       - 'visual-studio-code'

@@ -13,6 +13,7 @@ packages:
       - 'git'
       - 'git-delta'
       - 'go-task'
+      - 'herdr'
       - 'jq'
       - 'podman'
       - 'podman-compose'

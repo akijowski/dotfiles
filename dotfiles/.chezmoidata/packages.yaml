@@ -15,6 +15,7 @@ packages:
       - 'go-task'
       - 'herdr'
       - 'jq'
+      - 'opencode'
       - 'podman'
       - 'podman-compose'
       # - 'podman-tui'

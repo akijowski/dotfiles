@@ -4,6 +4,18 @@
 [user]
     email = {{ .data.git.email | quote }}
     name = {{ .data.git.name | quote }}
+{{- with .data.onepassword }}
+    signingkey = {{ onepasswordRead (printf "op://%s/%s/public key" .vault .items.ssh_pub_key) }}
+{{- end }}
+
+[gpg]
+    format = "ssh"
+
+[gpg "ssh"]
+    program = "/Applications/1Password.app/Contents/MacOS/op-ssh-sign"
+
+[commit]
+    gpgsign = true
 
 {{ if .data.git.enforceSSH -}}
 [url "ssh://git@github.com/"]
@@ -24,8 +36,6 @@
     helper = "osxkeychain"
 {{- end }}
 
-[gpg]
-    format = "ssh"
 
 [interactive]
     diffFilter = delta --color-only

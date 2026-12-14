@@ -1,4 +1,8 @@
 data:
+  onepassword:
+    vault: "2pwmwbxr7dt7aabj6oa5qzevaa"
+    items:
+      ssh_pub_key: "voggkiwewjkecxggmrmkixrf4u"
   git:
     enforceSSH: true
     email: "agkijow@gmail.com"
